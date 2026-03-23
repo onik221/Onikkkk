@@ -18,14 +18,14 @@
     "ignoreCommand": []
   },
 "adminBot": [
-    "61582192014081"
+    "61578522068895"
   ],
   "whiteListMode": {
     "enable": false,
     "whiteListIds": [],
     "notes": "if you enable this feature, only the ids in the whiteListIds section can use the bot"
   },
-  "nickNameBot": "তো্ঁমা্ঁগো্ঁ দু্ঁষ্ট্ঁ না্ঁনি্ঁ",
+  "nickNameBot": "তো্ঁমা্ঁগো্ঁ দু্ঁষ্ট্ঁ না্ঁনি্ঁ 😆🙈",
   "prefix": "!",
   "database": {
     "type": "sqlite",
